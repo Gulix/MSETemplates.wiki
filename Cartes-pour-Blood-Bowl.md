@@ -31,6 +31,18 @@ Les fichiers ont une extension `.mse-set` qui peut être ouverte directement par
 
 ## 3 - Génération des images
 
+Je vais passer sur l'utilisation du logiciel, ce n'est pas le but (et les liens en tête d'article vous y aideront). 
 
+Pour générer les images de toutes ces cartes, un simple click sur `File` \ `Export` \ `All Card Images ...` suffit. Une fenêtre s'ouvre : 
+
+![](http://tof.canardpc.com/view/7bc4cac6-7f58-42fd-a59a-3778bb56646a.jpg)
+
+Remplacez la valeur du premier champ (Format) en `{card.card_name}.jpg`. C'est très important, le reste ne fonctionnera pas sans ça !
+
+Cliquez sur OK, sélectionnez un répertoire où sauvegarder vos cartes, et voilà ! Toutes vos cartes sont générées sous forme de fichiers images.
 
 ## 4 - Impression
+
+Pour l'impression, des dos de cartes reprenant le style [sont disponibles](http://www.mediafire.com/download/ll466jel2flosej/BBCards-Back.zip).
+
+Vous pouvez ensuite passer par un imprimeur de cartes à jouer et créer ainsi vos propres decks : PrinterStudio, Artscow. Ou les imprimer vous-même, en utilisant un template sous word ou autre.
